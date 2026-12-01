@@ -1,0 +1,6 @@
+@Lab10_Dyachenko_HostAddress = http://localhost:5005
+
+GET {{Lab10_Dyachenko_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
